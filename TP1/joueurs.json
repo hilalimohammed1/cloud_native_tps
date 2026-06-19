@@ -1,0 +1,10 @@
+[
+  {
+    "id": 1,"idEquipe": 5, "nom": "Messi", "numero": 10, "poste": "Attaquant"},
+  {
+    "id": 2, "idEquipe": 1, "nom": "Hakimi", "numero": 2, "poste": "Defenseur"},
+  {
+    "id": 3, "idEquipe": 3, "nom": "Modric", "numero": 10, "poste": "Milieu"},
+  {
+    "id": 4, "idEquipe": 3 ,"nom": "Vinicius" ,"numero": 7 ,"poste": "Attaquant"}
+]
